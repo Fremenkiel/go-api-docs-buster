@@ -1,0 +1,13 @@
+api
+docs
+developer
+developers
+dev
+swagger
+redoc
+sandbox
+sandbox-api
+test-api
+staging-api
+graphql
+graph
